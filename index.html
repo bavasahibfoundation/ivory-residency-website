@@ -49,6 +49,8 @@ button{font-family:inherit}
 .bookwrap>div{padding:22px!important}
 section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="padding: 100px"]{padding-top:56px!important;padding-bottom:56px!important}
 .sbar{padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;gap:8px!important}
+.roompills{flex-wrap:nowrap!important;gap:8px!important}.rp-l{display:none}.roompills button{flex:1 1 0!important;padding:12px 4px!important;font-size:13.5px!important;white-space:nowrap;min-width:0}
+.addr{white-space:nowrap;font-size:min(15px,3.15vw)!important}
 .sbar a{flex:1 1 0!important;padding:11px 4px!important;font-size:12px!important;letter-spacing:.6px!important;white-space:nowrap}
 }
 </style>
@@ -129,17 +131,13 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
       </div>
       <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener noreferrer" style="height: 56px; display: flex; align-items: center; justify-content: center; background: #5E3F22; color: #FFFFFF; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">Check Availability</a>
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
-      <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 16px; margin-right: 6px">Room</span>
+    <div class="roompills" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+      <span class="rp-l" style="font-family: Jost, sans-serif; font-weight: 500; font-size: 16px; margin-right: 6px">Room</span>
       <sc-for list="{{rooms}}" as="r" hint-placeholder-count="3">
         <button data-on-click="{{r.pick}}" aria-pressed="{{r.on}}" style="{{r.tab}}">{{r.name}}</button>
       </sc-for>
     </div>
-    <div style="background: #F6F3EE; padding: 16px 18px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center">
-      <span style="font-size: 15px; line-height: 1.55; color: #3D3D3D; flex: 1 1 420px">{{message}}</span>
-      <span style="font-family: Jost, sans-serif; font-size: 17px; font-weight: 600; color: #5E3F22">{{estimate}}</span>
-      <a href="{{waLink}}" style="font-family: Jost, sans-serif; font-size: 15px; font-weight: 600; color: #5E3F22">Or send on WhatsApp</a>
-    </div>
+    <div style="font-family: Jost, sans-serif; font-size: 17px; font-weight: 600; color: #5E3F22">{{estimate}}</div>
   </div>
 </section>
 
@@ -305,9 +303,9 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
   <div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 120px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between">
     <div style="display: flex; flex-direction: column; gap: 8px">
       <img src="logo-full.png" alt="The Ivory Residency" style="height: 120px; width: auto; display: block; align-self: flex-start">
-      <span style="font-size: 15px">Central Junction, opp. Max Fashion, Adoor, Kerala 691523</span>
-      <span style="font-size: 15px">Check in from 2 pm · Check out by 11 am</span>
-      <span style="font-size: 11px; color: #9C8C78; max-width: 640px; line-height: 1.5">Explore photos via Wikimedia Commons: Achankovil River by Athulvis, CC BY-SA 4.0; Sasthamcotta Lake by Arunelectra, CC BY-SA 3.0; Aranmula by Nithinmohan, CC BY-SA 3.0; Konni and Adavi by Abhijith VG, CC BY-SA 4.0; Munroe Island by Sanu N, CC BY-SA 4.0; Jatayu Earth’s Center by cidfromkerala, CC0; Ashtamudi Lake by Timothy A. Gonsalves, CC BY-SA 4.0; Thenmala and Palaruvi by Satheesan.vn, CC BY-SA 3.0; Alappuzha by Ingo Mehling, CC BY-SA 4.0; Varkala Cliff by Krissubh, CC BY-SA 4.0; Sabarimala by AnjanaMenon, CC BY-SA 3.0.</span>
+      <span class="addr" style="font-size: 15px">Central Junction, opp. Max Fashion, Adoor, Kerala 691523</span>
+      <span class="addr" style="font-size: 15px">Check in from 2 pm · Check out by 11 am</span>
+      <a href="credits.html" style="font-size: 12px; color: #9C8C78; text-decoration: underline">Photo credits</a>
     </div>
     <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px">
       <a href="tel:+918590072317" style="color: #E2C7A6">Phone: 085900 72317</a>
