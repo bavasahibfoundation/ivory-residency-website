@@ -19,19 +19,20 @@ class Component extends DCLogic {
       { name: 'Ivory Suite', pics: ['suite-b.webp', 'suite-a.webp', 'suite-c.webp', 'suite-d.webp', 'suite-bath.webp', 'suite-bath2.webp'], price: '₹2,890', rate: 2890, max: 3, guests: 'Up to 3 guests', count: '2 suites', g: '#9C7650, #4A3119', blurb: 'Our largest rooms, ideal for families. ₹3,590 for 3.' }
     ];
     const TOWNS = [
-      { name: 'Ezhamkulam', km: '≈ 6 km', note: '' },
-      { name: 'Kodumon', km: '≈ 8 km', note: '' },
-      { name: 'Enathu', km: '≈ 10 km', note: '' },
-      { name: 'Pandalam', km: '≈ 10 km', note: 'Just a short drive. Stay in Adoor and reach Pandalam in minutes.' },
-      { name: 'Pathanamthitta', km: '≈ 17 km', note: 'Adoor is a calm base for Pathanamthitta and the Sabarimala route.' },
-      { name: 'Kottarakkara', km: '≈ 17 km', note: 'Coming up the MC Road from Kottarakkara? We are right on your way.' },
+      { name: 'Ezhamkulam', km: '≈ 6 km', note: 'A few minutes from Ezhamkulam. Ideal for temple festival visitors and family functions.' },
+      { name: 'Kodumon', km: '≈ 8 km', note: 'Visiting Kodumon? Stay at Central Junction, Adoor, with free parking for your car.' },
+      { name: 'Enathu', km: '≈ 10 km', note: 'A short drive down the MC Road from Enathu to Central Junction, Adoor.' },
+      { name: 'Pandalam', km: '≈ 11 km', note: 'Just a short drive. Stay in Adoor and reach Pandalam in minutes.' },
+      { name: 'Kottarakkara', km: '≈ 17 to 20 km', note: 'Coming up the MC Road from Kottarakkara? We are right on your way.' },
       { name: 'Pathanapuram', km: '≈ 25 km', note: 'An easy drive to a clean, comfortable room at Central Junction.' },
-      { name: 'Punalur', km: '≈ 30 km', note: 'Travelling from Punalur or Tamil Nadu? Break your journey with us.' }
+      { name: 'Punalur', km: '≈ 28 km', note: 'Travelling from Punalur or Tamil Nadu? Break your journey with us.' },
+      { name: 'Pathanamthitta', km: '≈ 17 km', note: 'Adoor is a calm base for Pathanamthitta and the Sabarimala route.' }
     ];
     const FAQS = [
       { q: 'What are the check in and check out times?', a: 'Check in from 2 pm. Check out by 11 am.' },
       { q: 'Is parking available?', a: 'Yes, parking is free for guests.' },
       { q: 'Is the front desk open at night?', a: 'Yes, our front desk is open 24 hours, and room service is available.' },
+      { q: 'Is Adoor on the way to Sabarimala?', a: 'Yes. Pilgrims coming up the MC Road from Thiruvananthapuram and Kottarakkara, or from Tamil Nadu via Punalur, pass through Adoor on the way to Pathanamthitta and Pampa. Sabarimala is about 90 km from the hotel. Our front desk is open 24 hours, so you can arrive late or leave early.' },
       { q: 'Are taxes included in the price?', a: 'Prices are per night. GST is added on top, and you get a GST bill.' }
     ];
     const light = (on) => 'min-height: 46px; padding: 10px 20px; cursor: pointer; font-family: Jost, sans-serif; font-size: 15px; font-weight: 500; ' + (on ? 'background: #5E3F22; color: #FFFFFF; border: 1px solid #5E3F22' : 'background: #FFFFFF; color: #1A1A1A; border: 1px solid #D9D2C7');
