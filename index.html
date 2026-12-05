@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://theivoryresidency.com/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Ivory Residency | Hotel in Adoor, Kerala | AC Rooms, Free Parking</title>
-<meta name="description" content="Clean, premium five room hotel at Central Junction, Adoor, opposite Max Fashion. AC rooms, free WiFi, free parking, 24 hour front desk. Call or WhatsApp 085900 72317.">
+<meta name="description" content="Clean five room hotel at Central Junction, Adoor, an easy drive from Pandalam, Kottarakkara, Pathanapuram and Punalur. AC rooms, TV, work desk, free WiFi, free parking. Call 085900 72317.">
 <meta property="og:title" content="The Ivory Residency, Hotel in Adoor">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theivoryresidency.com/">
@@ -47,7 +47,10 @@
     {"@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Free parking", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "24 hour front desk", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Room service", "value": true}
+    {"@type": "LocationFeatureSpecification", "name": "Room service", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "TV in every room", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Work desk in every room", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Wardrobe in every room", "value": true}
   ],
   "potentialAction": {
     "@type": "ReserveAction",
@@ -264,7 +267,7 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
         <div style="padding: 28px 26px 32px; display: flex; flex-direction: column; gap: 14px">
           <span style="font-family: Cinzel, serif; font-weight: 500; font-size: 26px">{{r.name}}</span>
           <span style="font-size: 15px; line-height: 1.65; color: #5F5F5F">{{r.blurb}}</span>
-          <span style="font-size: 14px; color: #7A5230; font-weight: 500">{{r.guests}} · {{r.count}} · AC · WiFi</span>
+          <span style="font-size: 14px; color: #7A5230; font-weight: 500">{{r.guests}} · {{r.count}} · AC · TV · Work desk · WiFi</span>
         </div>
       </div>
     </sc-for>
@@ -315,13 +318,14 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
         <span style="font-family: Jost, sans-serif; color: #E2C7A6; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase">Find Us</span>
         <span style="font-family: Cinzel, serif; font-size: 28px; font-weight: 500; line-height: 1.2">Central Junction, Adoor</span>
         <span style="font-size: 15px; color: #EFE6DA">Opposite Max Fashion, Kannamkode, Adoor 691523. Free parking.</span>
-        <span style="font-size: 15px; color: #EFE6DA; line-height: 1.6">A short drive from Ezhamkulam, Kodumon, Enathu, Pandalam, Pathanamthitta and Kottarakkara.</span>
+        <span style="font-size: 15px; color: #EFE6DA; line-height: 1.6">Easy to reach from Ezhamkulam, Kodumon, Enathu, Pandalam, Kottarakkara, Pathanapuram, Punalur, Pathanamthitta and Ranni.</span>
         <div style="display: flex; flex-wrap: wrap; gap: 8px">
           <sc-for list="{{towns}}" as="t" hint-placeholder-count="5">
             <button data-on-click="{{t.pick}}" aria-pressed="{{t.on}}" style="{{t.tab}}">{{t.name}}</button>
           </sc-for>
         </div>
         <span style="font-family: Jost, sans-serif; font-size: 22px; color: #E2C7A6">{{town.km}} from {{town.name}}</span>
+        <span style="font-size: 15px; color: #EFE6DA; line-height: 1.6">{{town.note}}</span>
         <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Ivory+Residency+Adoor" target="_blank" rel="noopener noreferrer" style="align-self: flex-start; background: #C19A73; color: #2A1A0C; padding: 15px 28px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">Open In Google Maps</a>
       </div>
     </div>
@@ -383,6 +387,6 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
 </div>
 </div>
 </template>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
