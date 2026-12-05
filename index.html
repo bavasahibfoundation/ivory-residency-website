@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ivory Residency, Adoor | Clean AC Rooms at Central Junction</title>
+<meta name="description" content="The Ivory Residency is a clean, premium five room hotel at Central Junction, Adoor, Kerala. AC rooms, free WiFi, free parking, 24 hour front desk. Book direct.">
+<meta property="og:title" content="The Ivory Residency, Adoor">
+<meta property="og:description" content="Clean, premium AC rooms at Central Junction, Adoor, Kerala. Book direct.">
+<meta property="og:image" content="hero.webp">
+<link rel="icon" href="logo-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F3EE}
+a{color:#7A5230}a:hover{color:#5E3F22}
+button{font-family:inherit}
+.btn:hover{filter:brightness(1.08)}
+.card{transition:transform .25s ease, box-shadow .25s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(60,40,20,0.16)}
+.nav a:hover{color:#E2C7A6}
+.kasavu{height:14px;background:linear-gradient(#C19A73,#C19A73) top/100% 3px no-repeat,linear-gradient(#C19A73,#C19A73) bottom/100% 1px no-repeat,repeating-linear-gradient(90deg,transparent 0 9px,rgba(193,154,115,.55) 9px 12px) center/100% 4px no-repeat}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="font-family: Jost, system-ui, sans-serif; color: #1A1A1A; background: #F6F3EE; min-height: 100vh">
+
+<!-- TOP BAR + NAV -->
+<div style="background: #4A3119; color: #EFE6DA; font-size: 14px">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between">
+    <span>Front desk open 24 hours</span>
+    <a href="tel:+918590072317" style="color: #EFE6DA; text-decoration: none">085900 72317</a>
+  </div>
+</div>
+<header style="background: #5E3F22; position: sticky; top: 0; z-index: 10; box-shadow: 0 6px 18px rgba(0,0,0,0.15)">
+  <div class="nav" style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+    <a href="#" aria-label="The Ivory Residency home" style="display: flex; align-items: center; gap: 14px; text-decoration: none">
+      <img src="logo-icon.png" alt="" style="height: 50px; width: auto; display: block">
+      <img src="logo-text.png" alt="The Ivory Residency" style="height: 34px; width: auto; display: block">
+    </a>
+    <nav style="display: flex; flex-wrap: wrap; gap: 26px; font-family: Jost, sans-serif; font-size: 16px; font-weight: 500">
+      <a href="#about" style="color: #FFFFFF; text-decoration: none">About</a>
+      <a href="#rooms" style="color: #FFFFFF; text-decoration: none">Our Rooms</a>
+      <a href="#facilities" style="color: #FFFFFF; text-decoration: none">Facilities</a>
+      <a href="#explore" style="color: #FFFFFF; text-decoration: none">Explore &amp; Location</a>
+    </nav>
+    <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener" style="background: #C19A73; color: #2A1A0C; padding: 15px 30px; text-decoration: none; font-weight: 500; letter-spacing: 1px; font-size: 14px; text-transform: uppercase">Book Now</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section style="position: relative; min-height: 640px; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #2E1E0F">
+  <img src="hero.webp" alt="Entrance of The Ivory Residency, Adoor" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
+  <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,18,8,0.55) 0%, rgba(30,18,8,0.62) 55%, rgba(30,18,8,0.8) 100%)"></div>
+  <div style="position: relative; max-width: 900px; padding: 80px 24px 160px; display: flex; flex-direction: column; gap: 22px; align-items: center">
+    <img src="logo-icon.png" alt="" style="height: 84px; width: auto; display: block">
+    <span style="font-family: Jost, sans-serif; color: #E2C7A6; font-size: 15px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase">★★★★★ 5.0 on Google</span>
+    <h1 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; color: #FFFFFF; font-size: clamp(46px, 7vw, 88px); line-height: 1.05">Enjoy A Clean, Premium Stay In Adoor</h1>
+    <p style="margin: 0; color: #EFE6DA; font-size: 18px; line-height: 1.7; max-width: 640px">Five clean, air conditioned rooms at the heart of South Kerala.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+      <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener" style="background: #C19A73; color: #2A1A0C; padding: 18px 34px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">Book Now</a>
+      <a class="btn" href="{{waLink}}" style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 17px 34px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">WhatsApp</a>
+      <a class="btn" href="tel:+918590072317" style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 17px 34px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">Call</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING CARD (overlaps hero) -->
+<section id="book" style="max-width: 1240px; margin: -110px auto 0; padding: 0 24px; position: relative; z-index: 2">
+  <div style="background: #FFFFFF; box-shadow: 0 24px 60px rgba(60,40,20,0.14); padding: 36px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 22px; align-items: end">
+      <label style="display: flex; flex-direction: column; gap: 10px; font-family: Jost, sans-serif; font-weight: 500; font-size: 16px">Check in date
+        <input type="date" value="{{date}}" onChange="{{setDate}}" style="height: 56px; border: 1px solid #D9D2C7; padding: 0 14px; font-size: 16px; font-family: Jost, sans-serif; background: #FFFFFF; color: #1A1A1A">
+      </label>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 16px">Nights</span>
+        <div style="display: flex; align-items: center; justify-content: space-between; height: 56px; border: 1px solid #D9D2C7">
+          <button onClick="{{nightsDown}}" aria-label="Fewer nights" style="width: 56px; height: 54px; border: 0; background: #F6F3EE; font-size: 22px; cursor: pointer; color: #5E3F22">−</button>
+          <span style="font-size: 18px; font-weight: 500">{{nights}}</span>
+          <button onClick="{{nightsUp}}" aria-label="More nights" style="width: 56px; height: 54px; border: 0; background: #F6F3EE; font-size: 22px; cursor: pointer; color: #5E3F22">+</button>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 16px">Guests</span>
+        <div style="display: flex; align-items: center; justify-content: space-between; height: 56px; border: 1px solid #D9D2C7">
+          <button onClick="{{guestsDown}}" aria-label="Fewer guests" style="width: 56px; height: 54px; border: 0; background: #F6F3EE; font-size: 22px; cursor: pointer; color: #5E3F22">−</button>
+          <span style="font-size: 18px; font-weight: 500">{{guests}}</span>
+          <button onClick="{{guestsUp}}" aria-label="More guests" style="width: 56px; height: 54px; border: 0; background: #F6F3EE; font-size: 22px; cursor: pointer; color: #5E3F22">+</button>
+        </div>
+      </div>
+      <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener" style="height: 56px; display: flex; align-items: center; justify-content: center; background: #5E3F22; color: #FFFFFF; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">Check Availability</a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+      <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 16px; margin-right: 6px">Room</span>
+      <sc-for list="{{rooms}}" as="r" hint-placeholder-count="3">
+        <button onClick="{{r.pick}}" aria-pressed="{{r.on}}" style="{{r.tab}}">{{r.name}}</button>
+      </sc-for>
+    </div>
+    <div style="background: #F6F3EE; padding: 16px 18px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center">
+      <span style="font-size: 15px; line-height: 1.55; color: #3D3D3D; flex: 1 1 420px">{{message}}</span>
+      <span style="font-family: Jost, sans-serif; font-size: 17px; font-weight: 600; color: #5E3F22">{{estimate}}</span>
+      <a href="{{waLink}}" style="font-family: Jost, sans-serif; font-size: 15px; font-weight: 600; color: #5E3F22">Or send on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; position: relative">
+  <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; right: 0; bottom: 20px; width: 340px; opacity: 0.06; pointer-events: none">
+  <div style="flex: 1 1 460px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+    <img src="exterior-tall.webp" alt="The Ivory Residency building and sign at Central Junction" style="width: 100%; height: 420px; object-fit: cover; display: block">
+    <img src="reception-tall.webp" alt="Reception desk" style="width: 100%; height: 340px; margin-top: 80px; object-fit: cover; display: block">
+  </div>
+  <div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 20px">
+    <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">About Us</span>
+    <h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; font-size: clamp(38px, 4.6vw, 58px); line-height: 1.1">A Spotless Stay At The Heart Of Adoor</h2>
+    <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #5F5F5F">A new five room hotel at Central Junction. Fresh, quiet and spotless, so you rest well before the next day of exploring.</p>
+        <a class="btn" href="#rooms" style="align-self: flex-start; background: #5E3F22; color: #FFFFFF; padding: 17px 32px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">Discover Rooms</a>
+  </div>
+</section>
+
+<!-- FACILITIES -->
+<div class="kasavu"></div>
+<section id="facilities" style="background: #EEE8DF">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 28px">
+    <div style="text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center">
+      <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">Facilities</span>
+      <h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; font-size: clamp(34px, 4vw, 50px)">The Hotel</h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+      <img src="entrance.webp" alt="Hotel entrance with plants and glass doors" style="width: 100%; height: 260px; object-fit: cover; display: block">
+      <img src="corridor-tall.webp" alt="Warmly lit corridor to the rooms" style="width: 100%; height: 260px; object-fit: cover; display: block">
+      <img src="corridor2-tall.webp" alt="Long corridor with soft lighting" style="width: 100%; height: 260px; object-fit: cover; display: block">
+    </div>
+    <div style="background: #FFFFFF; box-shadow: 0 10px 30px rgba(60,40,20,0.06); display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr))">
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 22px 12px; text-align: center; border-right: 1px solid #EAE1D3">
+        <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7A5230" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6l14.2 12M19.1 6L4.9 18M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg>
+        <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 17px">Air Conditioned</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 22px 12px; text-align: center; border-right: 1px solid #EAE1D3">
+        <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7A5230" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg>
+        <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 17px">Free WiFi</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 22px 12px; text-align: center; border-right: 1px solid #EAE1D3">
+        <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7A5230" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+        <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 17px">Free Parking</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 22px 12px; text-align: center; border-right: 1px solid #EAE1D3">
+        <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7A5230" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 17px">24 Hour Desk</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 22px 12px; text-align: center; border-right: 1px solid #EAE1D3">
+        <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7A5230" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 8V6M10 6h4"/></svg>
+        <span style="font-family: Jost, sans-serif; font-weight: 500; font-size: 17px">Room Service</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section id="rooms" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 52px">
+  <div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+    <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">The Pleasure Of Comfort</span>
+    <h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; font-size: clamp(38px, 4.6vw, 58px)">Rooms &amp; Suites</h2>
+    <p style="margin: 0; font-size: 16px; color: #5F5F5F">Opening offer prices per night, plus GST.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px">
+    <sc-for list="{{rooms}}" as="r" hint-placeholder-count="3">
+      <div class="card" style="background: #FFFFFF; box-shadow: 0 10px 30px rgba(60,40,20,0.06); display: flex; flex-direction: column">
+        <div style="position: relative; height: 280px; overflow: hidden; background: #2E1E0F">
+          <img src="{{r.img}}" alt="{{r.alt}}" onClick="{{r.zoom}}" style="width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in">
+          <button onClick="{{r.prev}}" aria-label="Previous photo" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; background: rgba(255,255,255,0.88); color: #5E3F22; font-size: 22px; cursor: pointer">‹</button>
+          <button onClick="{{r.next}}" aria-label="Next photo" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; background: rgba(255,255,255,0.88); color: #5E3F22; font-size: 22px; cursor: pointer">›</button>
+          <span style="position: absolute; right: 12px; top: 12px; background: rgba(30,18,8,0.7); color: #FFFFFF; font-size: 13px; padding: 5px 10px">{{r.counter}}</span>
+        </div>
+        <div style="display: flex; margin: -32px 26px 0; position: relative">
+          <span style="flex: 1; background: #5E3F22; color: #FFFFFF; font-family: Jost, sans-serif; font-weight: 600; font-size: 18px; padding: 18px 10px; text-align: center; border-right: 1px solid rgba(255,255,255,0.25)">{{r.price}}/Night</span>
+          <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener" style="flex: 1; background: #5E3F22; color: #FFFFFF; font-family: Jost, sans-serif; font-weight: 600; font-size: 18px; padding: 18px 10px; text-align: center; text-decoration: none">Book Now</a>
+        </div>
+        <div style="padding: 28px 26px 32px; display: flex; flex-direction: column; gap: 14px">
+          <span style="font-family: Cinzel, serif; font-weight: 500; font-size: 26px">{{r.name}}</span>
+          <span style="font-size: 15px; line-height: 1.65; color: #5F5F5F">{{r.blurb}}</span>
+          <span style="font-size: 14px; color: #7A5230; font-weight: 500">{{r.guests}} · {{r.count}} · AC · WiFi</span>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- EXPLORE + LOCATION -->
+<div class="kasavu"></div>
+<section id="explore" style="background: #F1EADF; position: relative; overflow: hidden">
+  <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; right: -40px; bottom: 0; width: 520px; opacity: 0.07; pointer-events: none">
+  <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; left: -80px; top: 60px; width: 380px; opacity: 0.05; pointer-events: none; transform: scaleX(-1)">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 36px; position: relative">
+    <div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+      <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">Kerala Around You</span>
+      <h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; font-size: clamp(38px, 4.6vw, 58px); line-height: 1.1">Stay With Us. See Kerala.</h2>
+      <p style="margin: 0; font-size: 17px; color: #5F5F5F">Backwaters, beaches, temples and hills, all a day trip from your room.</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center">
+      <sc-for list="{{cats}}" as="c" hint-placeholder-count="6">
+        <button onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="{{c.tab}}">{{c.name}}</button>
+      </sc-for>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
+      <sc-for list="{{places}}" as="pl" hint-placeholder-count="8">
+        <div class="card" style="background: #FFFFFF; display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(60,40,20,0.08)">
+          <div style="position: relative">
+            <img src="{{pl.img}}" alt="{{pl.name}}" style="width: 100%; aspect-ratio: 32 / 22; object-fit: cover; display: block">
+            <span style="position: absolute; left: 12px; top: 12px; background: #5E3F22; color: #FFFFFF; font-family: Jost, sans-serif; font-weight: 600; font-size: 15px; padding: 6px 12px">{{pl.km}}</span>
+          </div>
+          <div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+            <span style="font-family: Cinzel, serif; font-weight: 500; font-size: 20px; line-height: 1.2">{{pl.name}}</span>
+            <span style="font-size: 14px; color: #6B5A48">{{pl.d}}</span>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+      <sc-for list="{{stats}}" as="st" hint-placeholder-count="3">
+        <div style="border-top: 3px solid #C19A73; background: rgba(255,255,255,0.6); padding: 18px 20px; display: flex; flex-direction: column; gap: 4px">
+          <span style="font-family: Jost, sans-serif; font-size: 30px; font-weight: 600; color: #5E3F22">{{st.n}}</span>
+          <span style="font-size: 14px; color: #5F5F5F">{{st.t}}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div id="location" style="background: #5E3F22; color: #FFFFFF; display: flex; flex-wrap: wrap">
+      <img src="parking.webp" alt="View from the hotel parking across the road to Max Fashion" style="flex: 1 1 420px; min-height: 320px; max-height: 420px; width: 100%; object-fit: cover; display: block">
+      <div style="flex: 1 1 380px; padding: 36px; display: flex; flex-direction: column; gap: 16px; justify-content: center">
+        <span style="font-family: Jost, sans-serif; color: #E2C7A6; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase">Find Us</span>
+        <span style="font-family: Cinzel, serif; font-size: 28px; font-weight: 500; line-height: 1.2">Central Junction, Adoor</span>
+        <span style="font-size: 15px; color: #EFE6DA">Opposite Max Fashion. Free parking.</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px">
+          <sc-for list="{{towns}}" as="t" hint-placeholder-count="5">
+            <button onClick="{{t.pick}}" aria-pressed="{{t.on}}" style="{{t.tab}}">{{t.name}}</button>
+          </sc-for>
+        </div>
+        <span style="font-family: Jost, sans-serif; font-size: 22px; color: #E2C7A6">{{town.km}} from {{town.name}}</span>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Ivory+Residency+Adoor" style="align-self: flex-start; background: #C19A73; color: #2A1A0C; padding: 15px 28px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">Open In Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="kasavu"></div>
+
+<!-- FAQ -->
+<section style="max-width: 900px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 10px">
+  <div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center; margin-bottom: 24px">
+    <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">Before You Arrive</span>
+    <h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; font-size: clamp(36px, 4.4vw, 52px)">Good To Know</h2>
+  </div>
+  <sc-for list="{{faqs}}" as="f" hint-placeholder-count="4">
+    <div style="background: #FFFFFF; box-shadow: 0 6px 20px rgba(60,40,20,0.05)">
+      <button onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; background: none; border: 0; padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font-family: Jost, sans-serif; font-size: 19px; font-weight: 500; color: #1A1A1A; cursor: pointer">{{f.q}}<span aria-hidden="true" style="font-size: 26px; color: #7A5230">{{f.sign}}</span></button>
+      <sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}">
+        <p style="margin: 0; padding: 0 26px 22px; font-size: 16px; line-height: 1.65; color: #5F5F5F">{{f.a}}</p>
+      </sc-if>
+    </div>
+  </sc-for>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #2E1E0F; color: #D9CBB8; position: relative; overflow: hidden">
+  <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; right: 20px; bottom: 0; width: 360px; opacity: 0.12; pointer-events: none; filter: brightness(2.2)">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 120px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <img src="logo-full.png" alt="The Ivory Residency" style="height: 120px; width: auto; display: block; align-self: flex-start">
+      <span style="font-size: 15px">Central Junction, opp. Max Fashion, Adoor, Kerala 691523</span>
+      <span style="font-size: 15px">Check in from 2 pm · Check out by 11 am</span>
+      <span style="font-size: 11px; color: #9C8C78; max-width: 640px; line-height: 1.5">Explore photos via Wikimedia Commons: Achankovil River by Athulvis, CC BY-SA 4.0; Sasthamcotta Lake by Arunelectra, CC BY-SA 3.0; Aranmula by Nithinmohan, CC BY-SA 3.0; Konni and Adavi by Abhijith VG, CC BY-SA 4.0; Munroe Island by Sanu N, CC BY-SA 4.0; Jatayu Earth’s Center by cidfromkerala, CC0; Ashtamudi Lake by Timothy A. Gonsalves, CC BY-SA 4.0; Thenmala and Palaruvi by Satheesan.vn, CC BY-SA 3.0; Alappuzha by Ingo Mehling, CC BY-SA 4.0; Varkala Cliff by Krissubh, CC BY-SA 4.0; Sabarimala by AnjanaMenon, CC BY-SA 3.0.</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px">
+      <a href="tel:+918590072317" style="color: #E2C7A6">Phone: 085900 72317</a>
+      <a href="https://wa.me/918590072317" style="color: #E2C7A6">WhatsApp: 085900 72317</a>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<sc-if value="{{lb.open}}" hint-placeholder-val="{{ false }}">
+  <div style="position: fixed; inset: 0; z-index: 50; background: rgba(20,12,5,0.95); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; box-sizing: border-box">
+    <button onClick="{{lb.close}}" aria-label="Close photo" style="position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; border: 1px solid rgba(255,255,255,0.5); background: transparent; color: #FFFFFF; font-size: 24px; cursor: pointer">×</button>
+    <img src="{{lb.img}}" alt="{{lb.alt}}" style="max-width: 100%; max-height: 78vh; object-fit: contain; display: block">
+    <div style="display: flex; gap: 14px; align-items: center; color: #EFE6DA; font-family: Jost, sans-serif; font-size: 16px">
+      <button onClick="{{lb.prev}}" aria-label="Previous photo" style="width: 48px; height: 48px; border: 0; background: #C19A73; color: #2A1A0C; font-size: 24px; cursor: pointer">‹</button>
+      <span>{{lb.caption}}</span>
+      <button onClick="{{lb.next}}" aria-label="Next photo" style="width: 48px; height: 48px; border: 0; background: #C19A73; color: #2A1A0C; font-size: 24px; cursor: pointer">›</button>
+    </div>
+  </div>
+</sc-if>
+
+<!-- STICKY BAR -->
+<div style="position: sticky; bottom: 0; z-index: 9; background: rgba(46,30,15,0.96); padding: 12px 16px; display: flex; gap: 10px; justify-content: center">
+  <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener" style="flex: 0 1 220px; text-align: center; background: #C19A73; color: #2A1A0C; padding: 15px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">Book Now</a>
+  <a class="btn" href="{{waLink}}" style="flex: 0 1 220px; text-align: center; background: transparent; border: 1px solid #C19A73; color: #FFFFFF; padding: 15px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">WhatsApp</a>
+  <a class="btn" href="tel:+918590072317" style="flex: 0 1 220px; text-align: center; border: 1px solid #C19A73; color: #FFFFFF; padding: 14px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">Call</a>
+</div>
+</div>
+</template>
+<script>
+const REMOTE={"ach": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Achankovil_river_from_Achankovil_forest_06.jpg/1280px-Achankovil_river_from_Achankovil_forest_06.jpg", "lake": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Sasthamcotta_Lake_By_ArunElectra.jpg/1280px-Sasthamcotta_Lake_By_ArunElectra.jpg", "ara": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Aranmula_valasadya.JPG/1280px-Aranmula_valasadya.JPG", "kon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adavi_Eco_Tourism.jpg/1280px-Adavi_Eco_Tourism.jpg", "mun": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Munroe_Island_Tourism.jpg/1280px-Munroe_Island_Tourism.jpg", "jatayu": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Jatayu_statue.jpg/1280px-Jatayu_statue.jpg", "ashtamudi": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Mangrove_Arch_Boat_Ashtamudi_Kollam_Kerala_Mar22_A7C_01490.jpg/1280px-Mangrove_Arch_Boat_Ashtamudi_Kollam_Kerala_Mar22_A7C_01490.jpg", "then": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Palaruvi_waterfalls.JPG/1280px-Palaruvi_waterfalls.JPG", "houseboat": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Kerala_Backwaters_near_Nedumudy_-_4.jpg/1280px-Kerala_Backwaters_near_Nedumudy_-_4.jpg", "cliff": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Varkala_Cliff_Sunset_by_KS.jpg/1280px-Varkala_Cliff_Sunset_by_KS.jpg", "sab": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Shabarimala.JPG"};
+const GRADE={base:{sat:0.62,bsat:0.3,exp:0.84,cp:1.5,teal:0.07,warm:0.05,lift:0.03,vig:0.6,pur:0,gam:1},
+ ach:{exp:0.82,cp:1.6},lake:{sat:0.36,exp:0.8,warm:0.02,teal:0.1,cp:1.6},ara:{exp:0.8,cp:1.6,sat:0.55},kon:{exp:0.76,cp:1.65,sat:0.5},mun:{exp:0.8,cp:1.65,sat:0.55},houseboat:{exp:0.78,cp:1.7,sat:0.6,vig:0.65},cliff:{pur:1,sat:0.45,warm:0.06,exp:0.82},sab:{sat:0.6,bsat:0.35,exp:0.98,cp:1.42,teal:0.06,lift:0.035,vig:0.4,gam:0.9}};
+const GRADED={};
+async function grade(k,W,H){const P=Object.assign({},GRADE.base,GRADE[k]||{});const b=await (await fetch(REMOTE[k],{mode:'cors'})).blob();const bm=await createImageBitmap(b);const r0=W/H;let sw=bm.width,sh=bm.height,sx=0,sy=0;if(sw/sh>r0){sw=sh*r0;sx=(bm.width-sw)/2}else{sh=sw/r0;sy=(bm.height-sh)/2}const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(bm,sx,sy,sw,sh,0,0,W,H);const im=x.getImageData(0,0,W,H),d=im.data;const S=v=>{v=Math.max(0,Math.min(1,v));return v<0.5?0.5*Math.pow(2*v,P.cp):1-0.5*Math.pow(2*(1-v),P.cp)};for(let i=0;i<d.length;i+=4){let r=d[i]/255,g=d[i+1]/255,bl=d[i+2]/255;let L=0.299*r+0.587*g+0.114*bl;const bluish=Math.max(0,Math.min(1,(bl-Math.max(r,g))*4));const purp=P.pur?Math.max(0,Math.min(1,(Math.min(r,bl)-g)*5)):0;const s=(P.sat*(1-bluish)+P.bsat*bluish)*(1-purp*0.8);r=L+(r-L)*s;g=L+(g-L)*s;bl=L+(bl-L)*s;if(P.gam!==1){r=Math.pow(Math.max(0,r),P.gam);g=Math.pow(Math.max(0,g),P.gam);bl=Math.pow(Math.max(0,bl),P.gam)}r*=P.exp;g*=P.exp;bl*=P.exp;r=S(r);g=S(g);bl=S(bl);L=0.299*r+0.587*g+0.114*bl;const a=(1-L)*(1-L),h=L*L;r+=-P.teal*a+P.warm*h;g+=0.25*P.teal*a+0.4*P.warm*h;bl+=0.6*P.teal*a-0.6*P.warm*h;r=P.lift+r*(1-P.lift);g=P.lift+g*(1-P.lift);bl=P.lift*1.1+bl*(1-P.lift);d[i]=r*255;d[i+1]=g*255;d[i+2]=bl*255}x.putImageData(im,0,0);x.globalCompositeOperation='multiply';const g2=x.createRadialGradient(W/2,H/2,Math.min(W,H)*0.35,W/2,H/2,Math.max(W,H)*0.72);g2.addColorStop(0,'rgba(255,255,255,0)');g2.addColorStop(1,'rgba(10,16,16,'+P.vig+')');x.fillStyle=g2;x.fillRect(0,0,W,H);return c.toDataURL('image/jpeg',0.86)}
+class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(s){Object.assign(this.state,s);render()}forceUpdate(){render()}}
+
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { room: 0, town: 0, nights: 1, guests: 2, date: '', faq: -1, pics: [0, 0, 0], lb: -1, cat: 'All' };
+  }
+  renderVals() {
+    const s = this.state;
+    const ROOMS = [
+      { name: 'Classic Room', pics: ['classic1-a.webp', 'classic2-a.webp', 'classic1-b.webp', 'classic2-b.webp', 'classic1-c.webp', 'classic2-c.webp', 'classic1-bath.webp'], price: '₹1,990', rate: 1990, max: 2, guests: 'Up to 2 guests', count: '2 rooms', g: '#B08A63, #6B4A2A', blurb: 'Bright and quiet, with a spotless bathroom.' },
+      { name: 'Deluxe Room', pics: ['deluxe-a.webp', 'deluxe-c.webp', 'deluxe-d.webp', 'deluxe-e.webp', 'deluxe-bath.webp', 'deluxe-bath2.webp'], price: '₹2,390', rate: 2390, max: 2, guests: 'Up to 2 guests', count: '1 room', g: '#C7A882, #7C5A37', blurb: 'Extra space for couples and business trips.' },
+      { name: 'Ivory Suite', pics: ['suite-b.webp', 'suite-a.webp', 'suite-c.webp', 'suite-d.webp', 'suite-bath.webp', 'suite-bath2.webp'], price: '₹2,890', rate: 2890, max: 3, guests: 'Up to 3 guests', count: '2 suites', g: '#9C7650, #4A3119', blurb: 'Our largest rooms, ideal for families. ₹3,590 for 3.' }
+    ];
+    const TOWNS = [
+      { name: 'Pandalam', km: '≈ 10 km', note: 'Just a short drive. Stay in Adoor and reach Pandalam in minutes.' },
+      { name: 'Pathanamthitta', km: '≈ 17 km', note: 'Adoor is a calm base for Pathanamthitta and the Sabarimala route.' },
+      { name: 'Kottarakkara', km: '≈ 17 km', note: 'Coming up the MC Road from Kottarakkara? We are right on your way.' },
+      { name: 'Pathanapuram', km: '≈ 25 km', note: 'An easy drive to a clean, comfortable room at Central Junction.' },
+      { name: 'Punalur', km: '≈ 30 km', note: 'Travelling from Punalur or Tamil Nadu? Break your journey with us.' }
+    ];
+    const FAQS = [
+      { q: 'What are the check in and check out times?', a: 'Check in from 2 pm. Check out by 11 am.' },
+      { q: 'Is parking available?', a: 'Yes, parking is free for guests.' },
+      { q: 'Is the front desk open at night?', a: 'Yes, our front desk is open 24 hours, and room service is available.' },
+      { q: 'Are taxes included in the price?', a: 'Prices are per night. GST is added on top, and you get a GST bill.' }
+    ];
+    const light = (on) => 'min-height: 46px; padding: 10px 20px; cursor: pointer; font-family: Jost, sans-serif; font-size: 15px; font-weight: 500; ' + (on ? 'background: #5E3F22; color: #FFFFFF; border: 1px solid #5E3F22' : 'background: #FFFFFF; color: #1A1A1A; border: 1px solid #D9D2C7');
+    const dark = (on) => 'min-height: 46px; padding: 10px 20px; cursor: pointer; font-family: Jost, sans-serif; font-size: 15px; font-weight: 500; ' + (on ? 'background: #C19A73; color: #2A1A0C; border: 1px solid #C19A73' : 'background: transparent; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.45)');
+    const PLACES = [
+      { name: 'Achankovil River', km: '≈ 10 km', tag: 'Nature', d: 'Green river valley flowing past Pandalam', img: 'G:ach', credit: 'Photo: Athulvis, CC BY-SA 4.0' },
+      { name: 'Sasthamcotta Lake', km: '≈ 17 km', tag: 'Nature', d: 'Golden sunsets on Kerala’s largest freshwater lake', img: 'G:lake', credit: 'Photo: Arunelectra, CC BY-SA 3.0' },
+      { name: 'Aranmula', km: '≈ 25 km', tag: 'Heritage', d: 'Snake boats and the famous metal mirror', img: 'G:ara', credit: 'Photo: Nithinmohan, CC BY-SA 3.0' },
+      { name: 'Konni and Adavi', km: '≈ 28 km', tag: 'Nature', d: 'Elephants and coracle rides through the forest', img: 'G:kon', credit: 'Photo: Abhijith VG, CC BY-SA 4.0' },
+      { name: 'Munroe Island', km: '≈ 30 km', tag: 'Backwaters', d: 'Canal cruises by country boat', img: 'G:mun', credit: 'Photo: Sanu N, CC BY-SA 4.0' },
+      { name: 'Jatayu Earth’s Center', km: '≈ 40 km', tag: 'Adventure', d: 'World’s largest bird sculpture', img: 'G:jatayu', credit: 'Photo: cidfromkerala, CC0' },
+      { name: 'Ashtamudi Lake', km: '≈ 46 km', tag: 'Backwaters', d: 'Mangrove tunnels and canoe rides', img: 'G:ashtamudi', credit: 'Photo: Timothy A. Gonsalves, CC BY-SA 4.0' },
+      { name: 'Thenmala and Palaruvi', km: '≈ 50 km', tag: 'Nature', d: 'Forest waterfalls and eco trails', img: 'G:then', credit: 'Photo: Satheesan.vn, CC BY-SA 3.0' },
+      { name: 'Alappuzha', km: '≈ 68 km', tag: 'Backwaters', d: 'Palm lined backwaters and houseboats', img: 'G:houseboat', credit: 'Photo: Ingo Mehling, CC BY-SA 4.0' },
+      { name: 'Varkala Cliff', km: '≈ 70 km', tag: 'Beach', d: 'Red cliffs and sunset cafes', img: 'G:cliff', credit: 'Photo: Krissubh, CC BY-SA 4.0' },
+      { name: 'Sabarimala', km: '≈ 90 km', tag: 'Heritage', d: 'Hill shrine of Lord Ayyappa', img: 'G:sab', credit: 'Photo: AnjanaMenon, CC BY-SA 3.0' }
+    ];
+    const CATS = ['All', 'Backwaters', 'Beach', 'Nature', 'Heritage', 'Adventure'];
+    const cats = CATS.map((c) => ({ name: c, on: c === s.cat, tab: light(c === s.cat), pick: () => this.setState({ cat: c }) }));
+    const places = PLACES.filter((x) => s.cat === 'All' || x.tag === s.cat);
+    const stats = [
+      { n: '11', t: 'sights within 90 km' },
+      { n: '≈ 90 km', t: 'to Thiruvananthapuram airport' },
+      { n: '≈ 140 km', t: 'to Kochi airport' }
+    ];
+    const room = ROOMS[s.room];
+    const guests = Math.min(s.guests, room.max);
+    const step = (i, d) => { const p = s.pics.slice(); const n = ROOMS[i].pics.length; p[i] = (p[i] + d + n) % n; this.setState({ pics: p }); };
+    const rooms = ROOMS.map((r, i) => ({ ...r, on: i === s.room, tab: light(i === s.room),
+      img: r.pics[s.pics[i]], alt: r.name + ' photo ' + (s.pics[i] + 1),
+      counter: (s.pics[i] + 1) + ' / ' + r.pics.length,
+      prev: () => step(i, -1), next: () => step(i, 1), zoom: () => this.setState({ lb: i }),
+      pick: () => this.setState({ room: i }) }));
+    const L = s.lb >= 0 ? ROOMS[s.lb] : null;
+    const lb = L ? { open: true, img: L.pics[s.pics[s.lb]], alt: L.name, caption: L.name + ' · ' + (s.pics[s.lb] + 1) + ' / ' + L.pics.length,
+      prev: () => step(s.lb, -1), next: () => step(s.lb, 1), close: () => this.setState({ lb: -1 }) } : { open: false };
+    const towns = TOWNS.map((t, i) => ({ ...t, on: i === s.town, tab: dark(i === s.town), pick: () => this.setState({ town: i }) }));
+    const faqs = FAQS.map((f, i) => ({ ...f, open: i === s.faq, sign: i === s.faq ? '−' : '+', toggle: () => this.setState({ faq: i === s.faq ? -1 : i }) }));
+    let dateText = 'date to be confirmed';
+    if (s.date) {
+      const d = new Date(s.date + 'T00:00:00');
+      if (!isNaN(d)) dateText = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+    const rate = room.max === 3 && guests === 3 ? 3590 : room.rate;
+    const nTxt = s.nights + (s.nights === 1 ? ' night' : ' nights');
+    const message = 'Hello, I would like to book the ' + room.name + ' at The Ivory Residency, Adoor. Check in: ' + dateText + ', ' + nTxt + ', ' + guests + (guests === 1 ? ' guest' : ' guests') + '.';
+    const estimate = '≈ ₹' + (rate * s.nights).toLocaleString('en-IN') + ' + GST';
+    return {
+      rooms, towns, faqs, lb, cats, places, stats, town: TOWNS[s.town],
+      amenities: [
+        { k: 'AC', t: 'Air Conditioned', s: 'Every room is AC, cool and quiet.' },
+        { k: 'Wi', t: 'Free WiFi', s: 'Stay connected throughout the hotel.' },
+        { k: 'P', t: 'Free Parking', s: 'Space for your car, free for guests.' },
+        { k: '24', t: '24 Hour Desk', s: 'Arrive any time, day or night.' },
+        { k: 'RS', t: 'Room Service', s: 'Ask the front desk whenever you need.' }
+      ],
+      date: s.date, nights: s.nights, guests, message, estimate,
+      waLink: 'https://wa.me/918590072317?text=' + encodeURIComponent(message),
+      setDate: (e) => this.setState({ date: e.target.value }),
+      nightsUp: () => this.setState({ nights: Math.min(s.nights + 1, 30) }),
+      nightsDown: () => this.setState({ nights: Math.max(s.nights - 1, 1) }),
+      guestsUp: () => this.setState({ guests: Math.min(guests + 1, room.max) }),
+      guestsDown: () => this.setState({ guests: Math.max(guests - 1, 1) })
+    };
+  }
+}
+
+const BLANK='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+const comp=new Component({});const tpl=document.getElementById('tpl');const app=document.getElementById('app');
+const HOLE=/\{\{\s*([^}]+?)\s*\}\}/g;
+function look(p,sc){p=p.trim();if(p==='true')return true;if(p==='false')return false;if(/^-?\d+(\.\d+)?$/.test(p))return +p;let v=sc;for(const k of p.split('.')){if(v==null)return undefined;v=v[k]}return v}
+function build(src,sc,out){for(const n of src.childNodes){if(n.nodeType===3){out.appendChild(document.createTextNode(n.nodeValue.replace(HOLE,(m,p)=>{const v=look(p,sc);return v==null?'':v})))}else if(n.nodeType===1){const t=n.tagName.toLowerCase();if(t==='sc-for'){const L=look(n.getAttribute('list').replace(HOLE,'$1'),sc)||[];const as=n.getAttribute('as');L.forEach((it,i)=>{const s2=Object.create(sc);s2[as]=it;s2.$index=i;build(n,s2,out)})}else if(t==='sc-if'){if(look(n.getAttribute('value').replace(HOLE,'$1'),sc))build(n,sc,out)}else{const el=n.namespaceURI==='http://www.w3.org/2000/svg'?document.createElementNS(n.namespaceURI,n.tagName):document.createElement(t);for(const a of n.attributes){const v=a.value;const whole=v.match(/^\{\{\s*([^}]+?)\s*\}\}$/);if(a.name.startsWith('hint-'))continue;if(whole){const val=look(whole[1],sc);if(a.name.startsWith('on')&&typeof val==='function'){el.addEventListener(a.name.slice(2),val)}else if(a.name==='value'){el.value=val==null?'':val}else if(val!=null&&val!==false){el.setAttribute(a.name,String(val))}}else el.setAttribute(a.name,v.replace(HOLE,(m,p)=>{const x=look(p,sc);return x==null?'':x}))}build(n.content||n,sc,el);out.appendChild(el)}}}}
+function render(){let v=comp.renderVals();if(v.places)v.places=v.places.map(p=>{const k=String(p.img).replace('G:','');return Object.assign({},p,{img:GRADED[k]||BLANK})});const f=document.createDocumentFragment();build(tpl.content,v,f);app.replaceChildren(f)}
+render();
+(async()=>{for(const k of Object.keys(REMOTE)){try{GRADED[k]=await grade(k,960,660);render()}catch(e){console.warn('grade',k,e)}}})();
+</script>
+</body>
+</html>
