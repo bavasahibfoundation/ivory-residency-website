@@ -58,7 +58,7 @@ class Component extends DCLogic {
     const guests = Math.min(s.guests, room.max);
     const step = (i, d) => { const p = s.pics.slice(); const n = ROOMS[i].pics.length; p[i] = (p[i] + d + n) % n; this.setState({ pics: p }); };
     const rooms = ROOMS.map((r, i) => ({ ...r, on: i === s.room, tab: light(i === s.room),
-      est: '≈ ₹' + ((r.max === 3 && Math.min(s.guests, r.max) === 3 ? 3590 : r.rate) * s.nights).toLocaleString('en-IN') + ' + GST',
+      est: '₹' + ((r.max === 3 && Math.min(s.guests, r.max) === 3 ? 3590 : r.rate) * s.nights).toLocaleString('en-IN') + ' + GST',
       img: r.pics[s.pics[i]], alt: r.name + ' photo ' + (s.pics[i] + 1),
       counter: (s.pics[i] + 1) + ' / ' + r.pics.length,
       prev: () => step(i, -1), next: () => step(i, 1), zoom: () => this.setState({ lb: i }),
