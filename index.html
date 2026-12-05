@@ -24,6 +24,7 @@ button{font-family:inherit}
 .card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(60,40,20,0.16)}
 .nav a:hover{color:#E2C7A6}
 .kasavu{height:14px;background:linear-gradient(#C19A73,#C19A73) top/100% 3px no-repeat,linear-gradient(#C19A73,#C19A73) bottom/100% 1px no-repeat,repeating-linear-gradient(90deg,transparent 0 9px,rgba(193,154,115,.55) 9px 12px) center/100% 4px no-repeat}
+.rp-c{display:flex;flex-direction:column;align-items:center;gap:8px}.rp-p{font-family:Jost,sans-serif;font-size:15px;font-weight:600;color:#5E3F22;opacity:0;transition:opacity .3s;white-space:nowrap}.rp-c button[aria-pressed="true"]+.rp-p{opacity:.6}
 .mmenu{display:none;position:relative}
 .mmenu summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border:1px solid rgba(193,154,115,.6)}
 .mmenu summary::-webkit-details-marker{display:none}
@@ -49,7 +50,7 @@ button{font-family:inherit}
 .bookwrap>div{padding:22px!important}
 section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="padding: 100px"]{padding-top:56px!important;padding-bottom:56px!important}
 .sbar{padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;gap:8px!important}
-.roompills{flex-wrap:nowrap!important;gap:8px!important}.rp-l{display:none}.roompills button{flex:1 1 0!important;padding:12px 4px!important;font-size:13.5px!important;white-space:nowrap;min-width:0}
+.roompills{flex-wrap:nowrap!important;gap:8px!important;align-items:flex-start!important}.rp-l{display:none}.rp-c{flex:1 1 0;min-width:0}.roompills button{width:100%;padding:12px 4px!important;font-size:13.5px!important;white-space:nowrap;min-width:0}
 .addr{white-space:nowrap;font-size:min(15px,3.15vw)!important}
 .sbar a{flex:1 1 0!important;padding:11px 4px!important;font-size:12px!important;letter-spacing:.6px!important;white-space:nowrap}
 }
@@ -134,10 +135,9 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
     <div class="roompills" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
       <span class="rp-l" style="font-family: Jost, sans-serif; font-weight: 500; font-size: 16px; margin-right: 6px">Room</span>
       <sc-for list="{{rooms}}" as="r" hint-placeholder-count="3">
-        <button data-on-click="{{r.pick}}" aria-pressed="{{r.on}}" style="{{r.tab}}">{{r.name}}</button>
+        <div class="rp-c"><button data-on-click="{{r.pick}}" aria-pressed="{{r.on}}" style="{{r.tab}}">{{r.name}}</button><span class="rp-p">{{r.est}}</span></div>
       </sc-for>
     </div>
-    <div style="font-family: Jost, sans-serif; font-size: 17px; font-weight: 600; color: #5E3F22">{{estimate}}</div>
   </div>
 </section>
 
@@ -145,7 +145,7 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
 <section id="about" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; position: relative">
   <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; right: 0; bottom: 20px; width: 340px; opacity: 0.06; pointer-events: none">
   <div style="flex: 1 1 460px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
-    <img src="exterior-tall.webp" alt="The Ivory Residency building and sign at Central Junction" style="width: 100%; height: 420px; object-fit: cover; display: block">
+    <img src="exterior-tall.webp" alt="The Ivory Residency building and sign at Central Junction" style="width: 100%; height: 340px; object-fit: cover; object-position: center bottom; display: block">
     <img src="reception-tall.webp" alt="Reception desk" style="width: 100%; height: 340px; margin-top: 80px; object-fit: cover; display: block">
   </div>
   <div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 20px">
