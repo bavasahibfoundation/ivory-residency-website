@@ -9,7 +9,7 @@ class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(s){Object.a
 class Component extends DCLogic {
   constructor(p) {
     super(p);
-    this.state = { room: 0, town: 0, nights: 1, guests: 2, date: '', faq: -1, pics: [0, 0, 0], lb: -1, cat: 'All' };
+    this.state = { room: 0, town: 3, nights: 1, guests: 2, date: '', faq: -1, pics: [0, 0, 0], lb: -1, cat: 'All' };
   }
   renderVals() {
     const s = this.state;
@@ -19,6 +19,9 @@ class Component extends DCLogic {
       { name: 'Ivory Suite', pics: ['suite-b.webp', 'suite-a.webp', 'suite-c.webp', 'suite-d.webp', 'suite-bath.webp', 'suite-bath2.webp'], price: '₹2,890', rate: 2890, max: 3, guests: 'Up to 3 guests', count: '2 suites', g: '#9C7650, #4A3119', blurb: 'Our largest rooms, ideal for families. ₹3,590 for 3.' }
     ];
     const TOWNS = [
+      { name: 'Ezhamkulam', km: '≈ 6 km', note: '' },
+      { name: 'Kodumon', km: '≈ 8 km', note: '' },
+      { name: 'Enathu', km: '≈ 10 km', note: '' },
       { name: 'Pandalam', km: '≈ 10 km', note: 'Just a short drive. Stay in Adoor and reach Pandalam in minutes.' },
       { name: 'Pathanamthitta', km: '≈ 17 km', note: 'Adoor is a calm base for Pathanamthitta and the Sabarimala route.' },
       { name: 'Kottarakkara', km: '≈ 17 km', note: 'Coming up the MC Road from Kottarakkara? We are right on your way.' },
