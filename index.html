@@ -145,7 +145,7 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
 <section id="about" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; position: relative">
   <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; right: 0; bottom: 20px; width: 340px; opacity: 0.06; pointer-events: none">
   <div style="flex: 1 1 460px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
-    <img src="front-v2.webp" alt="The Ivory Residency building and sign at Central Junction" style="width: 100%; height: 340px; object-fit: cover; display: block">
+    <picture style="display:block"><source media="(max-width: 760px)" srcset="front-phone.webp"><img src="front-v2.webp" alt="The Ivory Residency building and sign at Central Junction" style="width: 100%; height: 340px; object-fit: cover; display: block"></picture>
     <img src="about-rec.webp" alt="Reception desk" style="width: 100%; height: 340px; margin-top: 80px; object-fit: cover; display: block">
   </div>
   <div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 20px">
@@ -335,6 +335,6 @@ section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="pa
 </div>
 </div>
 </template>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
