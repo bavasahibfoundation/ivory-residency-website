@@ -112,7 +112,7 @@ h1,h2,h3{text-wrap:balance}
 .rp-l{align-self:flex-start;line-height:46px}
 @media (max-width:760px){
 .mbr{display:inline}
-.plgrid>*{flex-basis:100%}
+.plgrid.open{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:12px!important;margin:14px -16px 0!important;padding:0 16px 6px;scrollbar-width:none}.plgrid::-webkit-scrollbar{display:none}.plgrid>*{flex:0 0 78%!important;scroll-snap-align:center}.plgrid img{aspect-ratio:4/3!important}
 .catgrid{display:grid!important;grid-template-columns:repeat(3,1fr)}
 .catgrid>*{width:100%;padding-left:4px!important;padding-right:4px!important}
 .towngrid{display:grid!important;grid-template-columns:1fr 1fr}
@@ -122,6 +122,68 @@ h1,h2,h3{text-wrap:balance}
 .facgrid>*:nth-child(2n){border-right:0!important}
 .hero-h{font-size:clamp(34px,10vw,42px)!important}
 }
+.mob{display:none}
+@media (max-width:760px){
+.mbook-only{display:flex!important;align-items:center;justify-content:center;height:58px;background:#5E3F22;color:#fff!important;text-decoration:none;font-size:15px;font-weight:500;letter-spacing:3px;text-transform:uppercase;box-shadow:0 18px 40px rgba(50,30,12,.25);animation:rise .6s ease both}
+.mbook{margin:-29px 16px 0!important}
+.mhotel-pics{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px 6px 0}
+.mhotel-pics img{display:block;width:100%;height:230px;object-fit:cover}
+.mtog.big{flex-direction:column;align-items:stretch;padding:0;gap:0}
+.mtog.big .mtog-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px}
+.mcolg{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;height:200px;padding:6px 6px 0}
+.mcolg img{width:100%;height:100%;object-fit:cover;display:block;background:#EFE7DB;color:transparent}
+.mcolg img:first-child{grid-row:1/3}
+.mcolg.kgr img{filter:saturate(.72) contrast(1.12) brightness(.9)}
+.desk{display:none!important}
+.mob{display:block}
+.mcol:not(.open){display:none!important}
+.hero-lg{display:none!important}
+.hero-in{padding:56px 22px 80px!important;gap:12px!important}
+.hero-in>p{font-size:15px!important;opacity:.9}
+.meye{display:flex;align-items:center;gap:8px;font-family:Jost,sans-serif;color:#7A5230;font-size:11.5px;letter-spacing:3.5px;text-transform:uppercase}
+.mbook{position:relative;z-index:3;margin:-66px 16px 0}
+.mbook-card{background:#fff;box-shadow:0 22px 50px rgba(50,30,12,.16);padding:20px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;animation:rise .6s ease both}
+.mbook-t{display:flex;flex-direction:column;gap:4px;min-width:0}
+.mbook-p{font-family:Cinzel,serif;font-size:21px;color:#1A1A1A;white-space:nowrap}
+.mbook-s{font-size:12px;color:#7d6d5c}
+.mbook-b{flex:0 0 auto;background:#5E3F22;color:#fff!important;text-decoration:none;padding:14px 18px;font-size:13px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase}
+.mhotel{padding:28px 16px 6px}
+.mhotel-card{background:#fff;box-shadow:0 12px 34px rgba(60,40,20,.08)}
+.mhotel-card>img{display:block;width:100%;height:210px;object-fit:cover;object-position:center 45%}
+.mhotel-b{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px}
+.mhotel-b h2{margin:0;font-family:Cinzel,serif;font-weight:500;font-size:25px;line-height:1.15}
+.mhotel-b p{margin:0;font-size:14.5px;line-height:1.6;color:#5F5F5F}
+.mam{display:grid;grid-template-columns:repeat(5,1fr);margin-top:8px;border-top:1px solid #EFE7DB;padding-top:14px}
+.mam div{display:flex;flex-direction:column;align-items:center;gap:6px}
+.mam svg{width:22px;height:22px;fill:none;stroke:#7A5230;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mam span{font-size:11px;color:#4a3a2a;white-space:nowrap}
+.exin>.mcol[style*="minmax(200px"].open{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:8px!important}.exin>.mcol[style*="minmax(200px"]>div{padding:12px 10px!important}.exin>.mcol[style*="minmax(200px"] span:first-child{font-size:18px!important}.exin>.mcol[style*="minmax(200px"] span:last-child{font-size:11.5px!important;line-height:1.35}
+section.msec[id]{display:block!important;padding:7px 16px!important;background:transparent!important}
+.msec .mcol.open{margin-top:14px}
+.mloc-x{display:none}
+#explore .exin{display:block!important;padding:0!important}
+#explore>img{display:none}
+section#rooms.msec{padding-top:20px!important}
+section#faq.msec{padding-bottom:28px!important}
+.mtog{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:0;padding:18px 20px;text-align:left;cursor:pointer;box-shadow:0 8px 24px rgba(60,40,20,.06);font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+.mtog:active{transform:scale(.99)}
+.mtog-t{display:flex;flex-direction:column;gap:5px}
+.mtog-h{font-family:Cinzel,serif;font-size:22px;font-weight:500;color:#1A1A1A}
+.mtog-s{font-size:13px;color:#7d6d5c}
+.mtog-i{flex:0 0 38px;height:38px;border:1px solid #D9CBB8;position:relative;transition:transform .3s ease,background .3s}
+.mtog-i::before,.mtog-i::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:1.5px;background:#5E3F22;transform:translate(-50%,-50%)}
+.mtog-i::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .3s}
+.mtog-i.open{transform:rotate(180deg);background:#F6F0E7}
+.mtog-i.open::after{opacity:0}
+.mcol.anim{animation:fadein .35s ease both}
+#location{margin-top:14px}
+#location>img{min-height:0!important;max-height:190px!important}
+#location>div{padding:24px 22px!important;gap:12px!important}
+.sbar{background:rgba(46,30,15,.97)!important}
+}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.mcol.anim,.mbook-card{animation:none}}
 </style>
 
 </head>
@@ -152,7 +214,7 @@ h1,h2,h3{text-wrap:balance}
     </nav>
     <details class="mmenu"><summary aria-label="Menu"><span></span><span></span><span></span></summary>
       <div class="mmenu-list">
-        <a href="#about">About</a><a href="#rooms">Our Rooms</a><a href="#facilities">Facilities</a><a href="#explore">Explore &amp; Location</a><a href="tel:+918590072317">Call 085900 72317</a>
+        <a href="#rooms">Rooms</a><a href="#explore">See Kerala</a><a href="#location">Location</a><a href="#faq">Good To Know</a><a href="tel:+918590072317">Call 085900 72317</a>
       </div>
     </details>
     <a class="btn dbook" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener noreferrer" style="background: #C19A73; color: #2A1A0C; padding: 15px 30px; text-decoration: none; font-weight: 500; letter-spacing: 1px; font-size: 14px; text-transform: uppercase">Book Now</a>
@@ -177,7 +239,7 @@ h1,h2,h3{text-wrap:balance}
 </section>
 
 <!-- BOOKING CARD (overlaps hero) -->
-<section id="book" class="bookwrap" style="max-width: 1240px; margin: -110px auto 0; padding: 0 24px; position: relative; z-index: 2">
+<section id="book" class="bookwrap desk" style="max-width: 1240px; margin: -110px auto 0; padding: 0 24px; position: relative; z-index: 2">
   <div style="background: #FFFFFF; box-shadow: 0 24px 60px rgba(60,40,20,0.14); padding: 36px; display: flex; flex-direction: column; gap: 24px">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 22px; align-items: end">
       <label style="display: flex; flex-direction: column; gap: 10px; font-family: Jost, sans-serif; font-weight: 500; font-size: 16px">Check in date
@@ -210,8 +272,32 @@ h1,h2,h3{text-wrap:balance}
   </div>
 </section>
 
+<!-- PHONE BOOK BOX -->
+<section class="mob mbook">
+  <a class="btn mbook-only" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener noreferrer">Book Now</a>
+</section>
+
+<!-- PHONE HOTEL BOX -->
+<section class="mob mhotel">
+  <div class="mhotel-card">
+    <div class="mhotel-pics"><img src="m-entrance.webp" alt="Entrance of The Ivory Residency" loading="lazy" decoding="async"><img src="m-reception.webp" alt="Reception desk and stairs" loading="lazy" decoding="async"></div>
+    <div class="mhotel-b">
+      <span class="meye"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 14px; height: 18px"> The Hotel</span>
+      <h2>A Spotless Stay In Adoor</h2>
+      <p>Five fresh, quiet rooms at Central Junction, opposite Max Fashion.</p>
+      <div class="mam">
+        <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v20M4.9 6l14.2 12M19.1 6L4.9 18M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg><span>AC</span></div>
+        <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg><span>WiFi</span></div>
+        <div><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg><span>Parking</span></div>
+        <div><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>24h Desk</span></div>
+        <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 8V6M10 6h4"/></svg><span>Service</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ABOUT -->
-<section id="about" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; position: relative">
+<section id="about" class="desk" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; position: relative">
   <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; right: 0; bottom: 20px; width: 340px; opacity: 0.06; pointer-events: none">
   <div style="flex: 1 1 460px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
     <img src="corridor.webp" alt="Hallway leading to the rooms" style="width: 100%; height: 340px; object-fit: cover; object-position: center 45%; display: block">
@@ -226,8 +312,8 @@ h1,h2,h3{text-wrap:balance}
 </section>
 
 <!-- FACILITIES -->
-<div class="kasavu"></div>
-<section id="facilities" style="background: #EEE8DF">
+<div class="kasavu desk"></div>
+<section id="facilities" class="desk" style="background: #EEE8DF">
   <div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 28px">
     <div style="text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center">
       <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">Facilities</span>
@@ -264,17 +350,22 @@ h1,h2,h3{text-wrap:balance}
 </section>
 
 <!-- ROOMS -->
-<section id="rooms" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 52px">
-  <div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+<section id="rooms" class="msec" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 52px">
+  <button class="mob mtog big" data-on-click="{{tg.rooms}}" aria-expanded="{{op.rooms}}">
+    <span class="mcolg"><img src="suite-b.webp" alt="Ivory Suite" loading="lazy" decoding="async"><img src="deluxe-a.webp" alt="Deluxe Room" loading="lazy" decoding="async"><img src="classic1-a.webp" alt="Classic Room" loading="lazy" decoding="async"></span><span class="mtog-row">
+    <span class="mtog-t"><span class="meye"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 14px; height: 18px"> Our Rooms</span><span class="mtog-h">Discover Rooms</span><span class="mtog-s">Classic, Deluxe and Ivory Suite</span></span>
+    <span class="mtog-i {{cl.rooms}}" aria-hidden="true"></span>
+  </span></button>
+  <div class="desk" style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
     <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">The Pleasure Of Comfort</span>
     <h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; font-size: clamp(38px, 4.6vw, 58px)">Rooms &amp; Suites</h2>
     <p style="margin: 0; font-size: 16px; color: #5F5F5F">Opening offer prices per night, plus GST.</p>
   </div>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px">
+  <div class="mcol {{cl.rooms}}" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px">
     <sc-for list="{{rooms}}" as="r" hint-placeholder-count="3">
       <div class="card" style="background: #FFFFFF; box-shadow: 0 10px 30px rgba(60,40,20,0.06); display: flex; flex-direction: column">
         <div style="position: relative; height: 280px; overflow: hidden; background: #2E1E0F">
-          <img src="{{r.img}}" alt="{{r.alt}}" data-on-click="{{r.zoom}}" style="width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in">
+          <img src="{{r.img}}" alt="{{r.alt}}" data-on-click="{{r.zoom}}" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in">
           <button data-on-click="{{r.prev}}" aria-label="Previous photo" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; background: rgba(255,255,255,0.88); color: #5E3F22; font-size: 22px; cursor: pointer">‹</button>
           <button data-on-click="{{r.next}}" aria-label="Next photo" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; background: rgba(255,255,255,0.88); color: #5E3F22; font-size: 22px; cursor: pointer">›</button>
           <span style="position: absolute; right: 12px; top: 12px; background: rgba(30,18,8,0.7); color: #FFFFFF; font-size: 13px; padding: 5px 10px">{{r.counter}}</span>
@@ -294,26 +385,31 @@ h1,h2,h3{text-wrap:balance}
 </section>
 
 <!-- EXPLORE + LOCATION -->
-<div class="kasavu"></div>
-<section id="explore" style="background: #F1EADF; position: relative; overflow: hidden">
+<div class="kasavu desk"></div>
+<section id="explore" class="msec" style="background: #F1EADF; position: relative; overflow: hidden">
   <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; right: -40px; bottom: 0; width: 520px; opacity: 0.07; pointer-events: none">
   <img src="palms.svg" alt="" aria-hidden="true" style="position: absolute; left: -80px; top: 60px; width: 380px; opacity: 0.05; pointer-events: none; transform: scaleX(-1)">
-  <div style="max-width: 1240px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 36px; position: relative">
-    <div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+  <div class="exin" style="max-width: 1240px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 36px; position: relative">
+    <button class="mob mtog big" data-on-click="{{tg.explore}}" aria-expanded="{{op.explore}}">
+      <span class="mcolg kgr"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Palaruvi_waterfalls.JPG/500px-Palaruvi_waterfalls.JPG" alt="Palaruvi waterfalls" loading="lazy" decoding="async"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Kerala_Backwaters_near_Nedumudy_-_4.jpg/500px-Kerala_Backwaters_near_Nedumudy_-_4.jpg" alt="Kerala backwaters" loading="lazy" decoding="async"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Varkala_Cliff_Sunset_by_KS.jpg/500px-Varkala_Cliff_Sunset_by_KS.jpg" alt="Varkala cliff" loading="lazy" decoding="async"></span><span class="mtog-row">
+    <span class="mtog-t"><span class="meye"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 14px; height: 18px"> Kerala Around You</span><span class="mtog-h">See Kerala</span><span class="mtog-s">11 sights within 90 km</span></span>
+    <span class="mtog-i {{cl.explore}}" aria-hidden="true"></span>
+  </span></button>
+    <div class="desk" style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
       <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">Kerala Around You</span>
       <h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; font-size: clamp(38px, 4.6vw, 58px); line-height: 1.1">Stay With Us.<br class="mbr"> See Kerala.</h2>
       <p style="margin: 0; font-size: 17px; color: #5F5F5F">Backwaters, beaches, temples and hills, all a day trip from your room.</p>
     </div>
-    <div class="catgrid" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center">
+    <div class="catgrid mcol {{cl.explore}}" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center">
       <sc-for list="{{cats}}" as="c" hint-placeholder-count="6">
         <button data-on-click="{{c.pick}}" aria-pressed="{{c.on}}" style="{{c.tab}}">{{c.name}}</button>
       </sc-for>
     </div>
-    <div class="plgrid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
+    <div class="plgrid mcol {{cl.explore}}" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
       <sc-for list="{{places}}" as="pl" hint-placeholder-count="8">
         <div class="card" style="background: #FFFFFF; display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(60,40,20,0.08)">
           <div style="position: relative">
-            <img src="{{pl.img}}" alt="{{pl.name}}" style="width: 100%; aspect-ratio: 32 / 22; object-fit: cover; display: block">
+            <img src="{{pl.img}}" alt="{{pl.name}}" decoding="async" style="width: 100%; aspect-ratio: 32 / 22; object-fit: cover; display: block">
             <span style="position: absolute; left: 12px; top: 12px; background: #5E3F22; color: #FFFFFF; font-family: Jost, sans-serif; font-weight: 600; font-size: 15px; padding: 6px 12px">{{pl.km}}</span>
           </div>
           <div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
@@ -323,7 +419,7 @@ h1,h2,h3{text-wrap:balance}
         </div>
       </sc-for>
     </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+    <div class="mcol {{cl.explore}}" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
       <sc-for list="{{stats}}" as="st" hint-placeholder-count="3">
         <div style="border-top: 3px solid #C19A73; background: rgba(255,255,255,0.6); padding: 18px 20px; display: flex; flex-direction: column; gap: 4px">
           <span style="font-family: Jost, sans-serif; font-size: 30px; font-weight: 600; color: #5E3F22">{{st.n}}</span>
@@ -337,27 +433,32 @@ h1,h2,h3{text-wrap:balance}
         <span style="font-family: Jost, sans-serif; color: #E2C7A6; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase">Find Us</span>
         <span style="font-family: Cinzel, serif; font-size: 28px; font-weight: 500; line-height: 1.2">Central Junction, Adoor</span>
         <span style="font-size: 15px; color: #EFE6DA">Opposite Max Fashion, Kannamkode, Adoor 691523. Free parking.</span>
-          <span style="font-size: 15px; color: #EFE6DA; line-height: 1.6">Easy to reach from Ezhamkulam, Kodumon, Enathu, Pandalam, Kottarakkara, Pathanapuram, Punalur, Pathanamthitta and Ranni.</span>
-        <div class="towngrid" style="display: flex; flex-wrap: wrap; gap: 8px">
+          <span class="mloc-x desk" style="font-size: 15px; color: #EFE6DA; line-height: 1.6">Easy to reach from Ezhamkulam, Kodumon, Enathu, Pandalam, Kottarakkara, Pathanapuram, Punalur, Pathanamthitta and Ranni.</span>
+        <div class="towngrid desk" style="display: flex; flex-wrap: wrap; gap: 8px">
           <sc-for list="{{towns}}" as="t" hint-placeholder-count="5">
             <button data-on-click="{{t.pick}}" aria-pressed="{{t.on}}" style="{{t.tab}}">{{t.name}}</button>
           </sc-for>
         </div>
-        <span style="font-family: Jost, sans-serif; font-size: 22px; color: #E2C7A6">{{town.km}} from {{town.name}}</span>
-          <span style="font-size: 15px; color: #EFE6DA; line-height: 1.6">{{town.note}}</span>
+        <span class="desk" style="font-family: Jost, sans-serif; font-size: 22px; color: #E2C7A6">{{town.km}} from {{town.name}}</span>
+          <span class="desk" style="font-size: 15px; color: #EFE6DA; line-height: 1.6">{{town.note}}</span>
         <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Ivory+Residency+Adoor" target="_blank" rel="noopener noreferrer" style="align-self: flex-start; background: #C19A73; color: #2A1A0C; padding: 15px 28px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">Open In Google Maps</a>
       </div>
     </div>
   </div>
 </section>
-<div class="kasavu"></div>
+<div class="kasavu desk"></div>
 
 <!-- FAQ -->
-<section style="max-width: 900px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 10px">
-  <div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center; margin-bottom: 24px">
+<section id="faq" class="msec" style="max-width: 900px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 10px">
+  <button class="mob mtog" data-on-click="{{tg.faq}}" aria-expanded="{{op.faq}}">
+    <span class="mtog-t"><span class="meye"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 14px; height: 18px"> Before You Arrive</span><span class="mtog-h">Good To Know</span><span class="mtog-s">Check in, parking, taxes and more</span></span>
+    <span class="mtog-i {{cl.faq}}" aria-hidden="true"></span>
+  </button>
+  <div class="desk" style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center; margin-bottom: 24px">
     <span style="display: flex; align-items: center; gap: 10px; font-family: Jost, sans-serif; color: #7A5230; font-size: 14px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase"><img src="lamp.svg" alt="" aria-hidden="true" style="width: 18px; height: 27px">Before You Arrive</span>
     <h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; font-size: clamp(36px, 4.4vw, 52px)">Good To Know</h2>
   </div>
+  <div class="mcol {{cl.faq}}" style="display: flex; flex-direction: column; gap: 10px">
   <sc-for list="{{faqs}}" as="f" hint-placeholder-count="4">
     <div style="background: #FFFFFF; box-shadow: 0 6px 20px rgba(60,40,20,0.05)">
       <button data-on-click="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; background: none; border: 0; padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font-family: Jost, sans-serif; font-size: 19px; font-weight: 500; color: #1A1A1A; cursor: pointer">{{f.q}}<span aria-hidden="true" style="font-size: 26px; color: #7A5230">{{f.sign}}</span></button>
@@ -366,6 +467,7 @@ h1,h2,h3{text-wrap:balance}
       </sc-if>
     </div>
   </sc-for>
+  </div>
 </section>
 
 <!-- FOOTER -->
@@ -408,6 +510,6 @@ h1,h2,h3{text-wrap:balance}
 </div>
 </div>
 </template>
-<script src="app.js?v=10"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@ class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(s){Object.a
 class Component extends DCLogic {
   constructor(p) {
     super(p);
-    this.state = { room: 0, town: 3, nights: 1, guests: 2, date: '', faq: -1, pics: [0, 0, 0], lb: -1, cat: 'All' };
+    this.state = { room: 0, town: 3, nights: 1, guests: 2, date: '', faq: -1, pics: [0, 0, 0], lb: -1, cat: 'All', sec: {} };
   }
   renderVals() {
     const s = this.state;
@@ -83,6 +83,9 @@ class Component extends DCLogic {
     const estimate = '≈ ₹' + (rate * s.nights).toLocaleString('en-IN') + ' + GST';
     return {
       rooms, towns, faqs, lb, cats, places, stats, town: TOWNS[s.town],
+      op: { rooms: !!s.sec.rooms, explore: !!s.sec.explore, faq: !!s.sec.faq },
+      cl: { rooms: s.sec.rooms ? 'open' : '', explore: s.sec.explore ? 'open' : '', faq: s.sec.faq ? 'open' : '' },
+      tg: ['rooms', 'explore', 'faq'].reduce((o, k) => { o[k] = () => { const sec = Object.assign({}, s.sec); sec[k] = !sec[k]; justOpened = sec[k] ? k : ''; this.setState({ sec }); if (k === 'explore' && sec[k]) startGrade(); }; return o; }, {}),
       amenities: [
         { k: 'AC', t: 'Air Conditioned', s: 'Every room is AC, cool and quiet.' },
         { k: 'Wi', t: 'Free WiFi', s: 'Stay connected throughout the hotel.' },
@@ -106,8 +109,11 @@ const comp=new Component({});const tpl=document.getElementById('tpl');const app=
 const HOLE=/\{\{\s*([^}]+?)\s*\}\}/g;
 function look(p,sc){p=p.trim();if(p==='true')return true;if(p==='false')return false;if(/^-?\d+(\.\d+)?$/.test(p))return +p;let v=sc;for(const k of p.split('.')){if(v==null)return undefined;v=v[k]}return v}
 function build(src,sc,out){for(const n of src.childNodes){if(n.nodeType===3){out.appendChild(document.createTextNode(n.nodeValue.replace(HOLE,(m,p)=>{const v=look(p,sc);return v==null?'':v})))}else if(n.nodeType===1){const t=n.tagName.toLowerCase();if(t==='sc-for'){const L=look(n.getAttribute('list').replace(HOLE,'$1'),sc)||[];const as=n.getAttribute('as');L.forEach((it,i)=>{const s2=Object.create(sc);s2[as]=it;s2.$index=i;build(n,s2,out)})}else if(t==='sc-if'){if(look(n.getAttribute('value').replace(HOLE,'$1'),sc))build(n,sc,out)}else{const el=n.namespaceURI==='http://www.w3.org/2000/svg'?document.createElementNS(n.namespaceURI,n.tagName):document.createElement(t);for(const a of n.attributes){const v=a.value;const whole=v.match(/^\{\{\s*([^}]+?)\s*\}\}$/);if(a.name.startsWith('hint-'))continue;if(a.name.startsWith('on')&&!whole)continue;if(whole){const val=look(whole[1],sc);if(a.name.startsWith('data-on-')){if(typeof val==='function')el.addEventListener(a.name.slice(8),val)}else if(a.name==='value'){el.value=val==null?'':val}else if(a.name.startsWith('on')){}else if(val!=null&&val!==false){el.setAttribute(a.name,String(val))}}else el.setAttribute(a.name,v.replace(HOLE,(m,p)=>{const x=look(p,sc);return x==null?'':x}))}build(n.content||n,sc,el);out.appendChild(el)}}}}
-function render(){let v=comp.renderVals();if(v.places)v.places=v.places.map(p=>{const k=String(p.img).replace('G:','');return Object.assign({},p,{img:GRADED[k]||BLANK})});const f=document.createDocumentFragment();build(tpl.content,v,f);const mo=!!app.querySelector('.mmenu[open]');app.replaceChildren(f);if(mo){const m=app.querySelector('.mmenu');if(m)m.open=true}}
+function render(){let v=comp.renderVals();if(v.places)v.places=v.places.map(p=>{const k=String(p.img).replace('G:','');return Object.assign({},p,{img:GRADED[k]||BLANK})});const f=document.createDocumentFragment();build(tpl.content,v,f);const mo=!!app.querySelector('.mmenu[open]');const pg=app.querySelector('.plgrid');const sl=pg?pg.scrollLeft:0;app.replaceChildren(f);if(mo){const m=app.querySelector('.mmenu');if(m)m.open=true}const pg2=app.querySelector('.plgrid');if(pg2&&sl)pg2.scrollLeft=sl;if(justOpened){app.querySelectorAll('#'+justOpened+' .mcol.open').forEach(e=>e.classList.add('anim'));justOpened=''}}
+let justOpened='';
 render();
 document.addEventListener('focusin',e=>{if(e.target.type==='date'&&!e.target.min)e.target.min=new Date().toISOString().slice(0,10)});
-(async()=>{for(const k of Object.keys(REMOTE)){try{GRADED[k]=await grade(k,960,660);render()}catch(e){GRADED[k]=REMOTE[k];render()}}})();
+let gradeStarted=false;
+function startGrade(){if(gradeStarted)return;gradeStarted=true;const phone=matchMedia('(max-width:760px)').matches;const W=phone?640:960,H=phone?440:660;(async()=>{let n=0;for(const k of Object.keys(REMOTE)){try{GRADED[k]=await grade(k,W,H)}catch(e){GRADED[k]=REMOTE[k]}n++;if(n%3===0)render();await new Promise(r=>setTimeout(r,30))}render()})()}
+(()=>{const ex=document.getElementById('explore');const phone=matchMedia('(max-width:760px)').matches;if(phone)return;if(!ex||!('IntersectionObserver' in window)){startGrade();return}const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();startGrade()}},{rootMargin:'800px'});io.observe(ex)})();
 document.addEventListener('click',e=>{const m=document.querySelector('.mmenu');if(!m||!m.open)return;if(e.target.closest('.mmenu-list a')||!e.target.closest('.mmenu'))m.open=false});
