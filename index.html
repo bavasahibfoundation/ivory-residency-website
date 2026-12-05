@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://upload.wikimedia.org; connect-src https://upload.wikimedia.org; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://theivoryresidency.com/">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Ivory Residency, Adoor | Clean AC Rooms at Central Junction</title>
 <meta name="description" content="The Ivory Residency is a clean, premium five room hotel at Central Junction, Adoor, Kerala. AC rooms, free WiFi, free parking, 24 hour front desk. Book direct.">
 <meta property="og:title" content="The Ivory Residency, Adoor">
@@ -24,6 +24,33 @@ button{font-family:inherit}
 .card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(60,40,20,0.16)}
 .nav a:hover{color:#E2C7A6}
 .kasavu{height:14px;background:linear-gradient(#C19A73,#C19A73) top/100% 3px no-repeat,linear-gradient(#C19A73,#C19A73) bottom/100% 1px no-repeat,repeating-linear-gradient(90deg,transparent 0 9px,rgba(193,154,115,.55) 9px 12px) center/100% 4px no-repeat}
+.mmenu{display:none;position:relative}
+.mmenu summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border:1px solid rgba(193,154,115,.6)}
+.mmenu summary::-webkit-details-marker{display:none}
+.mmenu summary span{display:block;width:20px;height:2px;background:#E2C7A6}
+.mmenu-list{position:absolute;right:0;top:52px;background:#4A3119;min-width:220px;box-shadow:0 18px 40px rgba(0,0,0,.35);display:flex;flex-direction:column;padding:6px 0}
+.mmenu-list a{color:#fff!important;text-decoration:none;padding:13px 20px;font-size:16px;border-bottom:1px solid rgba(193,154,115,.18)}
+.mmenu-list a:last-child{border-bottom:0;color:#E2C7A6!important}
+@media (max-width:760px){
+.topbar{display:none}
+.hdr-in{padding:8px 16px!important;flex-wrap:nowrap!important}
+.lg-i{height:34px!important}.lg-t{height:22px!important}
+.hdr-in>a:first-child{gap:10px!important}
+.dnav,.dbook{display:none!important}
+.mmenu{display:block}
+.hero{min-height:0!important}
+.hero-in{padding:44px 20px 120px!important;gap:14px!important}
+.hero-lg{height:52px!important}
+.hero-in>span{font-size:12px!important;letter-spacing:3px!important}
+.hero-h{font-size:clamp(30px,9vw,40px)!important;line-height:1.12!important}
+.hero-in>p{font-size:16px!important}
+.hero-btns{display:none!important}
+.bookwrap{margin-top:-84px!important;padding:0 14px!important}
+.bookwrap>div{padding:22px!important}
+section[style*="padding: 110px"],div[style*="padding: 100px"],section[style*="padding: 100px"]{padding-top:56px!important;padding-bottom:56px!important}
+.sbar{padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;gap:8px!important}
+.sbar a{flex:1 1 0!important;padding:11px 4px!important;font-size:12px!important;letter-spacing:.6px!important;white-space:nowrap}
+}
 </style>
 
 </head>
@@ -33,38 +60,43 @@ button{font-family:inherit}
 <div style="font-family: Jost, system-ui, sans-serif; color: #1A1A1A; background: #F6F3EE; min-height: 100vh">
 
 <!-- TOP BAR + NAV -->
-<div style="background: #4A3119; color: #EFE6DA; font-size: 14px">
+<div class="topbar" style="background: #4A3119; color: #EFE6DA; font-size: 14px">
   <div style="max-width: 1240px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between">
     <span>Front desk open 24 hours</span>
     <a href="tel:+918590072317" style="color: #EFE6DA; text-decoration: none">085900 72317</a>
   </div>
 </div>
-<header style="background: #5E3F22; position: sticky; top: 0; z-index: 10; box-shadow: 0 6px 18px rgba(0,0,0,0.15)">
-  <div class="nav" style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<header class="hdr" style="background: #5E3F22; position: sticky; top: 0; z-index: 10; box-shadow: 0 6px 18px rgba(0,0,0,0.15)">
+  <div class="nav hdr-in" style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
     <a href="#" aria-label="The Ivory Residency home" style="display: flex; align-items: center; gap: 14px; text-decoration: none">
-      <img src="logo-icon.png" alt="" style="height: 50px; width: auto; display: block">
-      <img src="logo-text.png" alt="The Ivory Residency" style="height: 34px; width: auto; display: block">
+      <img class="lg-i" src="logo-icon.png" alt="" style="height: 50px; width: auto; display: block">
+      <img class="lg-t" src="logo-text.png" alt="The Ivory Residency" style="height: 34px; width: auto; display: block">
     </a>
-    <nav style="display: flex; flex-wrap: wrap; gap: 26px; font-family: Jost, sans-serif; font-size: 16px; font-weight: 500">
+    <nav class="dnav" style="display: flex; flex-wrap: wrap; gap: 26px; font-family: Jost, sans-serif; font-size: 16px; font-weight: 500">
       <a href="#about" style="color: #FFFFFF; text-decoration: none">About</a>
       <a href="#rooms" style="color: #FFFFFF; text-decoration: none">Our Rooms</a>
       <a href="#facilities" style="color: #FFFFFF; text-decoration: none">Facilities</a>
       <a href="#explore" style="color: #FFFFFF; text-decoration: none">Explore &amp; Location</a>
     </nav>
-    <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener noreferrer" style="background: #C19A73; color: #2A1A0C; padding: 15px 30px; text-decoration: none; font-weight: 500; letter-spacing: 1px; font-size: 14px; text-transform: uppercase">Book Now</a>
+    <details class="mmenu"><summary aria-label="Menu"><span></span><span></span><span></span></summary>
+      <div class="mmenu-list">
+        <a href="#about">About</a><a href="#rooms">Our Rooms</a><a href="#facilities">Facilities</a><a href="#explore">Explore &amp; Location</a><a href="tel:+918590072317">Call 085900 72317</a>
+      </div>
+    </details>
+    <a class="btn dbook" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener noreferrer" style="background: #C19A73; color: #2A1A0C; padding: 15px 30px; text-decoration: none; font-weight: 500; letter-spacing: 1px; font-size: 14px; text-transform: uppercase">Book Now</a>
   </div>
 </header>
 
 <!-- HERO -->
-<section style="position: relative; min-height: 640px; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #2E1E0F">
+<section class="hero" style="position: relative; min-height: 640px; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #2E1E0F">
   <img src="hero.webp" alt="Entrance of The Ivory Residency, Adoor" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
   <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,18,8,0.55) 0%, rgba(30,18,8,0.62) 55%, rgba(30,18,8,0.8) 100%)"></div>
-  <div style="position: relative; max-width: 900px; padding: 80px 24px 160px; display: flex; flex-direction: column; gap: 22px; align-items: center">
-    <img src="logo-icon.png" alt="" style="height: 84px; width: auto; display: block">
+  <div class="hero-in" style="position: relative; max-width: 900px; padding: 80px 24px 160px; display: flex; flex-direction: column; gap: 22px; align-items: center">
+    <img class="hero-lg" src="logo-icon.png" alt="" style="height: 84px; width: auto; display: block">
     <span style="font-family: Jost, sans-serif; color: #E2C7A6; font-size: 15px; font-weight: 400; letter-spacing: 4px; text-transform: uppercase">★★★★★ 5.0 on Google</span>
-    <h1 style="margin: 0; font-family: Cinzel, serif; font-weight: 500; color: #FFFFFF; font-size: clamp(46px, 7vw, 88px); line-height: 1.05">Enjoy A Clean, Premium Stay In Adoor</h1>
+    <h1 class="hero-h" style="margin: 0; font-family: Cinzel, serif; font-weight: 500; color: #FFFFFF; font-size: clamp(46px, 7vw, 88px); line-height: 1.05">Enjoy A Clean, Premium Stay In Adoor</h1>
     <p style="margin: 0; color: #EFE6DA; font-size: 18px; line-height: 1.7; max-width: 640px">Five clean, air conditioned rooms at the heart of South Kerala.</p>
-    <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+    <div class="hero-btns" style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
       <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener noreferrer" style="background: #C19A73; color: #2A1A0C; padding: 18px 34px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">Book Now</a>
       <a class="btn" href="{{waLink}}" style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 17px 34px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">WhatsApp</a>
       <a class="btn" href="tel:+918590072317" style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 17px 34px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 15px">Call</a>
@@ -73,7 +105,7 @@ button{font-family:inherit}
 </section>
 
 <!-- BOOKING CARD (overlaps hero) -->
-<section id="book" style="max-width: 1240px; margin: -110px auto 0; padding: 0 24px; position: relative; z-index: 2">
+<section id="book" class="bookwrap" style="max-width: 1240px; margin: -110px auto 0; padding: 0 24px; position: relative; z-index: 2">
   <div style="background: #FFFFFF; box-shadow: 0 24px 60px rgba(60,40,20,0.14); padding: 36px; display: flex; flex-direction: column; gap: 24px">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 22px; align-items: end">
       <label style="display: flex; flex-direction: column; gap: 10px; font-family: Jost, sans-serif; font-weight: 500; font-size: 16px">Check in date
@@ -298,7 +330,7 @@ button{font-family:inherit}
 </sc-if>
 
 <!-- STICKY BAR -->
-<div style="position: sticky; bottom: 0; z-index: 9; background: rgba(46,30,15,0.96); padding: 12px 16px; display: flex; gap: 10px; justify-content: center">
+<div class="sbar" style="position: sticky; bottom: 0; z-index: 9; background: #2E1E0F; padding: 12px 16px; display: flex; gap: 10px; justify-content: center">
   <a class="btn" href="https://be.aiosell.com/book/8a79cd9871" target="_blank" rel="noopener noreferrer" style="flex: 0 1 220px; text-align: center; background: #C19A73; color: #2A1A0C; padding: 15px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">Book Now</a>
   <a class="btn" href="{{waLink}}" style="flex: 0 1 220px; text-align: center; background: transparent; border: 1px solid #C19A73; color: #FFFFFF; padding: 15px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">WhatsApp</a>
   <a class="btn" href="tel:+918590072317" style="flex: 0 1 220px; text-align: center; border: 1px solid #C19A73; color: #FFFFFF; padding: 14px; text-decoration: none; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 14px">Call</a>
