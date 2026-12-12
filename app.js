@@ -14,9 +14,9 @@ class Component extends DCLogic {
   renderVals() {
     const s = this.state;
     const ROOMS = [
-      { name: 'Classic Room', pics: ['classic1-a.webp', 'classic2-a.webp', 'classic1-b.webp', 'classic2-b.webp', 'classic1-c.webp', 'classic2-c.webp', 'classic1-bath.webp'], price: '₹1,990', rate: 1990, max: 2, guests: 'Up to 2 guests', count: '2 rooms', g: '#B08A63, #6B4A2A', blurb: 'Bright and quiet, with a spotless bathroom.' },
-      { name: 'Deluxe Room', pics: ['deluxe-a.webp', 'deluxe-c.webp', 'deluxe-d.webp', 'deluxe-e.webp', 'deluxe-bath.webp', 'deluxe-bath2.webp'], price: '₹2,390', rate: 2390, max: 2, guests: 'Up to 2 guests', count: '1 room', g: '#C7A882, #7C5A37', blurb: 'Extra space for couples and business trips.' },
-      { name: 'Ivory Suite', pics: ['suite-b.webp', 'suite-a.webp', 'suite-c.webp', 'suite-d.webp', 'suite-bath.webp', 'suite-bath2.webp'], price: '₹2,890', rate: 2890, max: 3, guests: 'Up to 3 guests', count: '2 suites', g: '#9C7650, #4A3119', blurb: 'Our largest rooms, ideal for families. ₹3,590 for 3.' }
+      { name: 'Classic Room', pics: ['classic1-a.webp', 'classic2-a.webp', 'classic1-b.webp', 'classic2-b.webp', 'classic1-c.webp', 'classic2-c.webp', 'classic1-bath.webp'], price: '₹1,890', rate: 1890, max: 2, guests: 'Up to 2 guests', count: '2 rooms', g: '#B08A63, #6B4A2A', blurb: 'Bright and quiet, with a spotless bathroom.' },
+      { name: 'Deluxe Room', pics: ['deluxe-a.webp', 'deluxe-c.webp', 'deluxe-d.webp', 'deluxe-e.webp', 'deluxe-bath.webp', 'deluxe-bath2.webp'], price: '₹2,290', rate: 2290, max: 2, guests: 'Up to 2 guests', count: '1 room', g: '#C7A882, #7C5A37', blurb: 'Extra space for couples and business trips.' },
+      { name: 'Ivory Suite', pics: ['suite-b.webp', 'suite-a.webp', 'suite-c.webp', 'suite-d.webp', 'suite-bath.webp', 'suite-bath2.webp'], price: '₹2,790', rate: 2790, max: 3, guests: 'Up to 3 guests', count: '2 suites', g: '#9C7650, #4A3119', blurb: 'Our largest rooms, ideal for families. ₹3,390 for 3.' }
     ];
     const TOWNS = [
       { name: 'Ezhamkulam', km: '≈ 6 km', note: 'A few minutes from Ezhamkulam. Ideal for temple festival visitors and family functions.' },
@@ -62,7 +62,7 @@ class Component extends DCLogic {
     const guests = Math.min(s.guests, room.max);
     const step = (i, d) => { const p = s.pics.slice(); const n = ROOMS[i].pics.length; p[i] = (p[i] + d + n) % n; this.setState({ pics: p }); };
     const rooms = ROOMS.map((r, i) => ({ ...r, on: i === s.room, tab: light(i === s.room),
-      est: '₹' + ((r.max === 3 && Math.min(s.guests, r.max) === 3 ? 3590 : r.rate) * s.nights).toLocaleString('en-IN') + ' + GST',
+      est: '₹' + ((r.max === 3 && Math.min(s.guests, r.max) === 3 ? 3390 : r.rate) * s.nights).toLocaleString('en-IN') + ' + GST',
       img: r.pics[s.pics[i]], alt: r.name + ' photo ' + (s.pics[i] + 1),
       counter: (s.pics[i] + 1) + ' / ' + r.pics.length,
       prev: () => step(i, -1), next: () => step(i, 1), zoom: () => this.setState({ lb: i }),
@@ -77,7 +77,7 @@ class Component extends DCLogic {
       const d = new Date(s.date + 'T00:00:00');
       if (!isNaN(d)) dateText = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
     }
-    const rate = room.max === 3 && guests === 3 ? 3590 : room.rate;
+    const rate = room.max === 3 && guests === 3 ? 3390 : room.rate;
     const nTxt = s.nights + (s.nights === 1 ? ' night' : ' nights');
     const message = 'Hello, I would like to book the ' + room.name + ' at The Ivory Residency, Adoor. Check in: ' + dateText + ', ' + nTxt + ', ' + guests + (guests === 1 ? ' guest' : ' guests') + '.';
     const estimate = '≈ ₹' + (rate * s.nights).toLocaleString('en-IN') + ' + GST';
