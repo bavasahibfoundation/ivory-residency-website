@@ -29,7 +29,7 @@ class Component extends DCLogic {
       { name: 'Pathanamthitta', km: '≈ 17 km', note: 'Adoor is a calm base for Pathanamthitta and the Sabarimala route.' }
     ];
     const FAQS = [
-      { q: 'What are the check in and check out times?', a: 'Check in from 2 pm. Check out by 11 am.' },
+      { q: 'What are the check in and check out times?', a: 'Check in from 2 pm. Check out by 12 pm.' },
       { q: 'Is parking available?', a: 'Yes, parking is free for guests.' },
       { q: 'Is the front desk open at night?', a: 'Yes, our front desk is open 24 hours, and room service is available.' },
       { q: 'Is Adoor on the way to Sabarimala?', a: 'Yes. Pilgrims coming up the MC Road from Thiruvananthapuram and Kottarakkara, or from Tamil Nadu via Punalur, pass through Adoor on the way to Pathanamthitta and Pampa. Sabarimala is about 90 km from the hotel. Our front desk is open 24 hours, so you can arrive late or leave early.' },
